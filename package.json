@@ -1,0 +1,20 @@
+{
+  "name": "our-story-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/generate-memory-manifest.js && vite --host 0.0.0.0",
+    "dev:local": "node scripts/local-preview.js",
+    "dev:vercel": "vercel dev",
+    "build": "node scripts/generate-memory-manifest.js && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.13.0"
+  },
+  "devDependencies": {
+    "vercel": "^69.11.1",
+    "vite": "^6.4.6"
+  }
+}
